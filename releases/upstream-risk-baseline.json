@@ -17,6 +17,29 @@
       "https://pkg\\.go\\.dev/v1/package/[A-Za-z0-9._~/-]+\\?licenses=true&version=v[0-9][A-Za-z0-9.+-]*",
       "https://github\\.com/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*",
       "https://gopkg\\.in/[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*"
+    ],
+    "vendor/github.com/aws/aws-sdk-go-v2/aws/signer/internal/v4/util.go": [
+      "https://docs\\.aws\\.amazon\\.com/IAM/latest/UserGuide/create-signed-request\\.html"
+    ],
+    "vendor/github.com/aws/aws-sdk-go-v2/internal/v4a/internal/v4/util.go": [
+      "https://docs\\.aws\\.amazon\\.com/IAM/latest/UserGuide/create-signed-request\\.html"
+    ],
+    "vendor/github.com/aws/aws-sdk-go-v2/service/sts/schemas/schemas.go": [
+      "https://sts\\.amazonaws\\.com/doc/2011-06-15/"
+    ],
+    "vendor/github.com/aws/smithy-go/document/internal/serde/serde.go": [
+      "https://golang\\.org/src/encoding/json/decode\\.go"
+    ],
+    "vendor/github.com/aws/smithy-go/document/json/encoder.go": [
+      "https://golang\\.org/src/encoding/json/encode\\.go#L652",
+      "https://tools\\.ietf\\.org/html/rfc7159#section-6",
+      "https://www\\.json\\.org/img/number\\.png"
+    ],
+    "vendor/github.com/aws/smithy-go/transport/http/protocol/internal/httpbinding/deserializer.go": [
+      "https://smithy\\.io/2\\.0/spec/http-bindings\\.html#httpresponsecode-trait"
+    ],
+    "vendor/github.com/aws/smithy-go/transport/http/protocol/internal/json/internal/stdlib/stdlib.go": [
+      "https://cs\\.opensource\\.google/go/go/\\+/refs/tags/go1\\.24\\.0:src/encoding/json/decode\\.go"
     ]
   },
   "files": {

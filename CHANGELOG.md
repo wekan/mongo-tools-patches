@@ -62,6 +62,17 @@ handled (their commits carry the short description and link).
 
 </details>
 
+# Upcoming mongo-tools-patches release
+
+**In short:** Release All can restore the reviewed dependencies for upstream
+**5d5b5a6** and pass the source audit.
+
+- [Refresh the reviewed Go graph for upstream 5d5b5a6](https://github.com/mongodb/mongo-tools/commit/5d5b5a62b0fb266909269035465b5713093825ae).
+  The upstream integration helpers use the migration-tools buffer. The
+  released multicall program has no dependency on that module. The audit
+  recognizes the exact new AWS and Smithy documentation references and the
+  STS XML namespace. Thanks to xet7.
+
 # upstream-b7505883209b950f70af691f007a0b2b2a0aad86 2026-11-25 mongo-tools-patches release
 
 **In short:** the tools are built with **Go 1.27.4**, **golang.org/x/crypto
