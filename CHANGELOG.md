@@ -62,7 +62,7 @@ handled (their commits carry the short description and link).
 
 </details>
 
-# Upcoming mongo-tools-patches release
+# upstream-5d5b5a62b0fb266909269035465b5713093825ae 2026-12-02 mongo-tools-patches release
 
 **In short:** Release All can restore the reviewed dependencies for upstream
 **5d5b5a6** and pass the source audit.
