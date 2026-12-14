@@ -62,6 +62,15 @@ handled (their commits carry the short description and link).
 
 </details>
 
+# Upcoming mongo-tools-patches release
+
+**In short:** The release builds use Go 1.27.5 and x/net 0.64.0.
+
+- [Update the reviewed tools build](https://github.com/wekan/mongo-tools-patches/commit/59dab69b7331d6fd16b4c2ce125264ebbe7754e8).
+  The patched Go toolchain and module graph pass the source audit. All
+  eight commands in the macOS ARM64 multicall binary report their version.
+  Thanks to xet7.
+
 # upstream-5d5b5a62b0fb266909269035465b5713093825ae 2026-12-02 mongo-tools-patches release
 
 **In short:** Release All can restore the reviewed dependencies for upstream
