@@ -18,6 +18,15 @@
       "https://github\\.com/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*",
       "https://gopkg\\.in/[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*"
     ],
+    "vendor/github.com/mongodb-labs/migration-tools/bsontools/compare.go": [
+      "https://www\\.mongodb\\.com/docs/manual/reference/bson\\-type\\-comparison\\-order/"
+    ],
+    "vendor/github.com/mongodb-labs/migration-tools/mongotools/connstring.go": [
+      "https://github\\.com/mongodb\\-js/mongosh/blob/fea739edfa86edc2a60756d9a9d478f87d94ddda/packages/arg\\-parser/src/uri\\-generator\\.ts\\#L308"
+    ],
+    "vendor/github.com/mongodb-labs/migration-tools/mongotools/recordid.go": [
+      "https://www\\.mongodb\\.com/docs/manual/reference/bson\\-type\\-comparison\\-order/"
+    ],
     "vendor/github.com/aws/aws-sdk-go-v2/aws/signer/internal/v4/util.go": [
       "https://docs\\.aws\\.amazon\\.com/IAM/latest/UserGuide/create-signed-request\\.html"
     ],

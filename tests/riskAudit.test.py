@@ -84,6 +84,31 @@ class RiskAudit(unittest.TestCase):
             self.file.write_text('fetch("'+url+'")')
             with self.assertRaisesRegex(ValueError, 'new URL'): r.inspect(self.root, self.policy)
 
+    def test_migration_tools_documentation_references_are_file_specific(self):
+        upstream = json.loads((ROOT/'releases/upstream-risk-baseline.json').read_text())
+        self.policy['allowUrlPatternsByFile'] = upstream['allowUrlPatternsByFile']
+        vendor = self.root/'vendor/github.com/mongodb-labs/migration-tools'
+        references = {
+            'bsontools/compare.go': 'https://www.mongodb.com/docs/manual/reference/bson-type-comparison-order/',
+            'mongotools/connstring.go': (
+                'https://github.com/mongodb-js/mongosh/blob/fea739edfa86edc2a60756d9a9d478f87d94ddda/'
+                'packages/arg-parser/src/uri-generator.ts#L308'
+            ),
+            'mongotools/recordid.go': 'https://www.mongodb.com/docs/manual/reference/bson-type-comparison-order/',
+        }
+        for name, url in references.items():
+            source = vendor/name
+            source.parent.mkdir(parents=True, exist_ok=True)
+            source.write_text(f'// Reference: {url}\n')
+            r.inspect(self.root, self.policy)
+            source.write_text(f'// Reference: {url}?unexpected=1\n')
+            with self.assertRaisesRegex(ValueError, 'new URL'):
+                r.inspect(self.root, self.policy)
+            source.unlink()
+        (vendor/'other.go').write_text(f'// Reference: {references["bsontools/compare.go"]}\n')
+        with self.assertRaisesRegex(ValueError, 'other.go: new URL'):
+            r.inspect(self.root, self.policy)
+
     def test_upstream_sbom_dependency_references_follow_version_bumps(self):
         # Upstream cyclonedx.sbom.json names each Go dependency version with a
         # deps.dev license-evidence URL and a pkg.go.dev page. They are metadata,

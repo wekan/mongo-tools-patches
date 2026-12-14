@@ -1,14 +1,14 @@
 {
-  "upstreamCommit": "5d5b5a62b0fb266909269035465b5713093825ae",
+  "upstreamCommit": "9f32a70b829e5a90f9079c7d298ac02bb1ada76e",
   "goVersion": "go1.27.5",
   "trees": {
     "source": {
-      "files": 864,
-      "sha256": "e5a624ad675a2a628c2ea162c0f9989b8a29a87107fa8000e66624b4c862a6c3"
+      "files": 680,
+      "sha256": "07c2d79c8f024f8a20a0147ee14f0c73d94bf6e8886ba27fcfac41aadf5d8860"
     },
     "vendor": {
-      "files": 2660,
-      "sha256": "bb52acedd495aba2004490d20d71e6eba962baed339c781ee8fa76d5b59f2a16"
+      "files": 2672,
+      "sha256": "2c14dc684d154d686753fa95dd21232dfe38ec3ba2ce4ae1cb7859f5214e3211"
     }
   }
 }
