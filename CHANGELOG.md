@@ -62,6 +62,17 @@ handled (their commits carry the short description and link).
 
 </details>
 
+# Upcoming mongo-tools-patches release
+
+**In short:** The release audit accepts the reviewed migration-tools
+documentation references at upstream 9f32a70.
+
+- [Restore builds for upstream 9f32a70](https://github.com/wekan/mongo-tools-patches/commit/fc2a0f3de931fa5664dd1279ef7195a14c156126).
+  The source audit recognizes three documentation references from
+  migration-tools. The Linux x64, macOS ARM64 and Windows x64 builds passed
+  their checksums, and all eight macOS commands passed the version check.
+  Thanks to xet7.
+
 # upstream-9f32a70b829e5a90f9079c7d298ac02bb1ada76e 2026-12-14 mongo-tools-patches release
 
 **In short:** The release builds use Go 1.27.5 and x/net 0.64.0.
