@@ -62,7 +62,7 @@ handled (their commits carry the short description and link).
 
 </details>
 
-# Upcoming mongo-tools-patches release
+# upstream-9f32a70b829e5a90f9079c7d298ac02bb1ada76e 2026-12-14 mongo-tools-patches release
 
 **In short:** The release audit accepts the reviewed migration-tools
 documentation references at upstream 9f32a70.
