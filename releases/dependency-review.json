@@ -1,7 +1,7 @@
 {
   "scope": "Informational dependency fingerprints. Ordinary changes do not block builds; automated risk indicators do. No AI approval is required.",
   "files": {
-    "releases/reviewed-go/go.mod": "85fb68e9da756d0916975c0a5b523860bc21ab7b9d3e2327d3d3d9a711455980",
-    "releases/reviewed-go/go.sum": "8dbf6be858404038dd53a4ee499f27265f7c9c015cfd76fbc800064200c0e574"
+    "releases/reviewed-go/go.mod": "476cdd4f7b4476e0076f627beaed103ab9af26ade08dcc2accf86d454c1f186d",
+    "releases/reviewed-go/go.sum": "9d995b44cfc29e81a77fda3cb9ddcd5d5bfd38c0b468a18db09c930c8dbd393a"
   }
 }
