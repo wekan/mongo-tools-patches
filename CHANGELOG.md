@@ -62,6 +62,10 @@ handled (their commits carry the short description and link).
 
 </details>
 
+# Upcoming mongo-tools-patches release
+
+- [Add a Setup menu and `git-pull` and `git-push` commands to both build scripts](https://github.com/wekan/mongo-tools-patches/commit/f9c9411e18b80f954bd05d7f5d97a7f06239fad3). Thanks to xet7.
+
 # upstream-9f32a70b829e5a90f9079c7d298ac02bb1ada76e 2026-12-14 mongo-tools-patches release
 
 **In short:** The release audit accepts the reviewed migration-tools
